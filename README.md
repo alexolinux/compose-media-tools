@@ -25,9 +25,6 @@ Orchestrated Media Tools for **[Raspberry PI](https://www.raspberrypi.com/tutori
 
 * [jellyfin](https://jellyfin.org/docs/general/installation/container/) Personal Streaming Platform
 * [komga](https://komga.org/docs/introduction) E-Book Reader & Manager
-* [nextcloud](https://github.com/nextcloud/docker) Personal open source file sharing server
-* [mariadb](https://hub.docker.com/_/mariadb) (nextcloud dependency)
-* [redis](https://www.docker.com/blog/how-to-use-the-redis-docker-official-image) (nextcloud dependency)
 
 ### `.env`
 
