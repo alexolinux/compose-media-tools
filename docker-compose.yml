@@ -33,10 +33,10 @@ services:
       - "25600:25600"
     volumes:
       - ${CONFIG}/komga:/config
-      - ${SDCARD}/books/novels:/data/novels
-      - ${SDCARD}/books/tech:/data/tech
-      - ${SDCARD}/books/comics:/data/comics
-      - ${SDCARD}/books/manga:/data/manga
+      - ${BOOKS}/novels:/data/novels
+      - ${BOOKS}/tech:/data/tech
+      - ${BOOKS}/comics:/data/comics
+      - ${BOOKS}/manga:/data/manga
 
     user: "${HOST_UID}:${HOST_GID}"
     environment:
