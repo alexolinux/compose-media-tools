@@ -25,7 +25,6 @@ Orchestrated Media Tools for **[Raspberry PI](https://www.raspberrypi.com/tutori
 
 * [jellyfin](https://jellyfin.org/docs/general/installation/container/) Personal Streaming Platform
 * [komga](https://komga.org/docs/introduction) E-Book Reader & Manager
-* [filebrowser](https://filebrowser.org/) Web-based file manager
 
 ### `.env`
 
