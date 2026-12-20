@@ -48,18 +48,19 @@ services:
     platform: linux/arm64
     container_name: filebrowser
     restart: unless-stopped
+    cpus: "1.5"
     networks:
       - net
     ports:
       - "8081:80"
-    cpus: "1.5"
+    volumes:
+      - ${FBROWSER}:/folder
+      - ${CONFIG}/filebrowser/data:/home/filebrowser/data
+    user: "${HOST_UID}:${HOST_GID}"
     environment:
       - TZ=${TZ}
       - PUID=${HOST_UID}
       - PGID=${HOST_GID}
-    volumes:
-      - ${FBROWSER}:/folder
-      - ${CONFIG}/filebrowser/data:/home/filebrowser/data
     logging:
       driver: json-file
       options:
