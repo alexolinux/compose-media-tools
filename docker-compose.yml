@@ -44,7 +44,7 @@ services:
       - PGID=${HOST_GID}
 
   filebrowser:
-    image: gtstef/filebrowser:stable
+    image: gtstef/filebrowser:${FBROWSER_VERSION:-stable}
     platform: linux/arm64
     container_name: filebrowser
     restart: unless-stopped
@@ -58,8 +58,8 @@ services:
       - PUID=${HOST_UID}
       - PGID=${HOST_GID}
     volumes:
-      - ${FBROWSER}/docs:/srv/docs
-      - ${FBROWSER}/data:/home/filebrowser/data
+      - ${FBROWSER}:/folder
+      - ${CONFIG}/filebrowser/data:/home/filebrowser/data
     logging:
       driver: json-file
       options:
