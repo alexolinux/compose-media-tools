@@ -5,7 +5,7 @@ services:
     hostname: jellyfin
     restart: unless-stopped
     networks:
-      - xlocal
+      - net
     ports:
       - "8096:8096"
       - "8920:8920"
@@ -28,7 +28,7 @@ services:
     hostname: komga
     restart: unless-stopped
     networks:
-      - xlocal
+      - net
     ports:
       - "25600:25600"
     volumes:
@@ -49,7 +49,7 @@ services:
     container_name: filebrowser
     restart: unless-stopped
     networks:
-      - xlocal
+      - net
     ports:
       - "8081:80"
     cpus: "1.5"
@@ -74,5 +74,7 @@ services:
 
 # Network
 networks:
-  xlocal:
+  net:
     driver: bridge
+    name: ${DOCKER_NETWORK}
+
